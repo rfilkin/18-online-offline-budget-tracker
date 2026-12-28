@@ -24,6 +24,6 @@
     "lite-server": "^2.6.1",
     "mongoose": "^9.13.6",
     "morgan": "^1.12.1",
-    "webpack": "^5.114.1"
+    "webpack": "^5.114.4"
   }
 }
